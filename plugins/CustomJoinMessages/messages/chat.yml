@@ -1,0 +1,34 @@
+# Toggles whether chat messages should be sent.
+Enabled: true
+
+Public:
+  # Whether public chat messages should be sent to the server's console.
+  Send-To-Console: true
+  First-Join:
+    1:
+      Permission: cjm.default
+      Radius: -1
+      Max-Players: -1
+      Messages:
+        1:
+          - "&a%name% &7присоединяется первый раз. &8(&a#%uniquejoins%&8)"
+  Join:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&a%name% &7присоединяется."
+  Quit:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&a%name% &7выходит."
+
+Private:
+  First-Join:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&7WДобро пожаловать."

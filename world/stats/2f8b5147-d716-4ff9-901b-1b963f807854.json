@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:short_grass": 2,
+      "minecraft:grass_block": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 1,
+      "minecraft:rotten_flesh": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 11710,
+      "minecraft:time_since_rest": 5650,
+      "minecraft:fall_one_cm": 1000,
+      "minecraft:walk_one_cm": 5349,
+      "minecraft:total_world_time": 5650,
+      "minecraft:leave_game": 12,
+      "minecraft:fly_one_cm": 20163,
+      "minecraft:damage_taken": 25,
+      "minecraft:play_time": 5650,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 96,
+      "minecraft:time_since_death": 5650
+    },
+    "minecraft:used": {
+      "minecraft:dirt": 1
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,50 @@
+world-id: 958ab69e-cf21-40f2-8723-a8ed884900e3
+global-journeymap-config: {journeymap-enabled: 'true', use-world-id: 'true', view-only-server-properties: 'true',
+    allow-multiplayer-settings: ALL, world-player-radar: ALL, world-player-radar-update-time: '5',
+    see-underground-players: ALL, hide-ops: 'false', hide-spectators: 'false', allow-death-points: 'true',
+    show-in-game-beacons: 'true', allow-waypoints: 'true', allow-right-click-teleport: 'true',
+    radar-lateral-distance: '512', radar-vertical-distance: '320', max-animals-data: '128',
+    max-ambient-creatures-data: '128', max-mobs-data: '128', max-players-data: '128',
+    max-villagers-data: '128', teleport-enabled: 'false', cross-dim-teleport: 'true',
+    render-range: '0', surface-render-range: '0', cave-render-range: '0', surface-mapping: ALL,
+    topo-mapping: ALL, biome-mapping: ALL, cave-mapping: ALL, radar-enabled: ALL,
+    player-radar-enabled: 'true', player-radar-names-enabled: 'true', villager-radar-enabled: 'true',
+    animal-radar-enabled: 'true', mob-radar-enabled: 'true', config-version: 6.1.0-beta99}
+global-xaeros-config: {cave-mode: true, nether-cave-mode: true, radar: true}
+global-voxel-config: {radar-allowed: true, radar-mobs-allowed: true, radar-players-allowed: true,
+    caves-allowed: true, teleport-command: tp %p %x %y %z}
+default-world-config: {enabled: 'false', teleport-enabled: 'false', render-range: '0',
+    surface-mapping: ALL, topo-mapping: ALL, biome-mapping: ALL, cave-mapping: ALL,
+    radar-enabled: ALL, player-radar-enabled: 'true', villager-radar-enabled: 'true',
+    animal-radar-enabled: 'true', mob-radar-enabled: 'true', config-version: 6.1.0-beta99}
+worlds:
+    world:
+        world-id: cd6a036c-9517-47fe-b7aa-f0a67d68cf8a
+        journeymap-config: {enabled: 'false', teleport-enabled: 'false', render-range: '0',
+            surface-mapping: ALL, topo-mapping: ALL, biome-mapping: ALL, cave-mapping: ALL,
+            radar-enabled: ALL, player-radar-enabled: 'true', villager-radar-enabled: 'true',
+            animal-radar-enabled: 'true', mob-radar-enabled: 'true', config-version: 6.1.0-beta99}
+        xaeros-config: {enabled: false, cave-mode: true, nether-cave-mode: true, radar: true}
+        voxel-config: {enabled: false, radar-allowed: true, radar-mobs-allowed: true,
+            radar-players-allowed: true, caves-allowed: true, teleport-command: tp
+                %p %x %y %z}
+    world_the_end:
+        world-id: e18da264-855e-4ec8-9aa5-4bb34d1e0c43
+        journeymap-config: {enabled: 'false', teleport-enabled: 'false', render-range: '0',
+            surface-mapping: ALL, topo-mapping: ALL, biome-mapping: ALL, cave-mapping: ALL,
+            radar-enabled: ALL, player-radar-enabled: 'true', villager-radar-enabled: 'true',
+            animal-radar-enabled: 'true', mob-radar-enabled: 'true', config-version: 6.1.0-beta99}
+        xaeros-config: {enabled: false, cave-mode: true, nether-cave-mode: true, radar: true}
+        voxel-config: {enabled: false, radar-allowed: true, radar-mobs-allowed: true,
+            radar-players-allowed: true, caves-allowed: true, teleport-command: tp
+                %p %x %y %z}
+    world_nether:
+        world-id: 3434360b-d91b-406d-864f-93ed6d0e2a1a
+        journeymap-config: {enabled: 'false', teleport-enabled: 'false', render-range: '0',
+            surface-mapping: ALL, topo-mapping: ALL, biome-mapping: ALL, cave-mapping: ALL,
+            radar-enabled: ALL, player-radar-enabled: 'true', villager-radar-enabled: 'true',
+            animal-radar-enabled: 'true', mob-radar-enabled: 'true', config-version: 6.1.0-beta99}
+        xaeros-config: {enabled: false, cave-mode: true, nether-cave-mode: true, radar: true}
+        voxel-config: {enabled: false, radar-allowed: true, radar-mobs-allowed: true,
+            radar-players-allowed: true, caves-allowed: true, teleport-command: tp
+                %p %x %y %z}
